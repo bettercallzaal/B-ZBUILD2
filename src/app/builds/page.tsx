@@ -3,7 +3,7 @@ import Link from "next/link";
 import { builds } from "@/data/builds";
 
 /* ------------------------------------------------------------------ */
-/*  B&Z Builds - every build, one card each, from src/data/builds.ts  */
+/*  B&Z Builds - builds and live sessions, one card each, from src/data/builds.ts  */
 /* ------------------------------------------------------------------ */
 
 export const metadata: Metadata = {

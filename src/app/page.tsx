@@ -321,7 +321,7 @@ export default function HomePage() {
               </Link>
               .{" "}
               <Link href="/builds" className="underline hover:text-white">
-                See every build
+                See the builds
               </Link>
               .
             </p>
