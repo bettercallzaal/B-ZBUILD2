@@ -31,7 +31,6 @@ export const builds: Build[] = [
     label: "21 Oct 2026",
     liveUrl: "/streams/2026-10-21",
     liveLabel: "Stream page",
-    repoUrl: "https://github.com/bettercallzaal/B-ZBUILD2",
   },
   {
     id: "2026-02-18-bz-builds-live",
@@ -47,7 +46,7 @@ export const builds: Build[] = [
     id: "bz-builds-site",
     name: "B&Z Builds site",
     summary:
-      "The public home for the show, where everything built on stream lands.",
+      "The public home for the show, with stream pages and this list of builds.",
     date: "2025-09-22",
     label: "22 Sep 2025",
     liveUrl: "https://b-zbuild-2.vercel.app",

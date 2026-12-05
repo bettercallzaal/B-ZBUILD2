@@ -9,7 +9,7 @@ import { builds } from "@/data/builds";
 export const metadata: Metadata = {
   title: "Builds - B&Z Builds",
   description:
-    "Everything BetterCallZaal and Ohnahji B have built together, one card per build.",
+    "The builds and live build sessions of BetterCallZaal and Ohnahji B, one card each.",
 };
 
 export default function BuildsPage() {
@@ -25,7 +25,7 @@ export default function BuildsPage() {
           <span className="text-[#F1C40F]">Builds</span>
         </h1>
         <p className="mt-3 text-white/60 max-w-2xl">
-          Everything{" "}
+          The builds and live build sessions of{" "}
           <a href="https://x.com/bettercallzaal" className="hover:text-white">
             BetterCallZaal
           </a>{" "}
@@ -33,8 +33,8 @@ export default function BuildsPage() {
           <a href="https://x.com/Ohnahji" className="hover:text-white">
             Ohnahji B
           </a>{" "}
-          of Ohnahji University have built together. When we build something
-          live, it lands here, one card per build.
+          of Ohnahji University, one card each. New ones get added as they
+          ship.
         </p>
 
         <ul className="mt-10 grid gap-5 sm:grid-cols-2">
