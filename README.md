@@ -65,6 +65,13 @@ NextAuth v5. Deployed on Vercel.
 
 Open a pull request against `master`. Builds from stream come in the same way.
 
+### Add a build
+
+To add a build, add one entry to `src/data/builds.ts`. The `/builds` page shows
+a card for each entry, newest first. Each entry needs an `id`, `name`, one-line
+`summary`, `date`, display `label`, `liveUrl` and `liveLabel`; `repoUrl` is
+optional. Check that every link works before you open the PR.
+
 ## License
 
 [MIT](LICENSE)

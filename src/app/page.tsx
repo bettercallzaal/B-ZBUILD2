@@ -319,6 +319,10 @@ export default function HomePage() {
               <Link href="/streams/2026-10-21" className="underline hover:text-white">
                 B&amp;Z Builds, 21 Oct 2026
               </Link>
+              .{" "}
+              <Link href="/builds" className="underline hover:text-white">
+                See the builds
+              </Link>
               .
             </p>
           </div>
