@@ -323,6 +323,10 @@ export default function HomePage() {
               <Link href="/builds" className="underline hover:text-white">
                 See the builds
               </Link>
+              .{" "}
+              <Link href="/streams" className="underline hover:text-white">
+                Past streams list
+              </Link>
               .
             </p>
           </div>
